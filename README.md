@@ -18,7 +18,7 @@ My profile picture is just a personal Logo of mine.
 |[Animaculum](https://github.com/BEGINWITHF/Animaculum.git)|A project trying to make a bot that can work ***between multi-devices*** also with a always adapting memory system. It will ***not out put in words but in behavior*** codes that control a virtual body. (this can be a lot of work...)|COMING SOON...|
 
 ### Minecraft Mods and Plugins
-> I only public on [Github](https://github.com/BEGINWITHF) and [Modrinth](https://modrinth.com/user/BEGINWITHF)(well... Modrinth review is quiet slow...)
+> I only public on [Github](https://github.com/BEGINWITHF) and [Modrinth](https://modrinth.com/user/BEGINWITHF)(well... Modrinth review is quiet slow...) also [Curseforge](https://www.curseforge.com/members/beginwithf/projects)
 
 |Name|Type|Description|Logo|
 |---|---|---|---|
