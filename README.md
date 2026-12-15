@@ -16,7 +16,7 @@ My profile picture is just a personal Logo of mine.
 ### Released One
 |Repository|Description|Logo|
 |---|---|---|
-|[real-time-manim](https://github.com/BEGINWITHF/real-time-manim.git) |Trying to accelerate the rendering process of Manim. Make it nore convenient designing using Manim. Also easier for an AI Agent to use.  |<img src="logos/real-time-manim.jpg" width="100" height="100" alt="real time manim logo" />|
+|[real-time-manim](https://github.com/BEGINWITHF/real-time-manim.git) |Trying to accelerate the rendering process of Manim. Make Manim animation designation easier and time saving. Also easier for an AI Agent to use.  |<img src="logos/real-time-manim.jpg" width="100" height="100" alt="real time manim logo" />|
 
 ### Still in Progress
 |Repository|Description|Logo|
