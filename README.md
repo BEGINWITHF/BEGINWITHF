@@ -2,7 +2,9 @@
 
 Just someone making things which it wants. Currently working on *"real-time-manim"* *"Cheese"* and *"Animaculum"* the most. 
 
-The co-founder of **Club Phormation** which is an organization in Shanghai Pinghe High School. Also previously a member of **Pinghe Robotic Club Ironpulse**. "**Team Daydream**" which is mentioned in the organization part of my profile, is a group I have tried to start for a long time but never succeed...
+Co-founder of **Team Axioviva**, an organization believes that the process of designing math animations can be much easier. 
+Co-founder of **Club PHormation**, a club in Shanghai Pinghe High School, focus on designing manim animations. 
+Previously member of **IronPulse 6941**, the FRC team of Shanghai Pinghe High School. 
 
 My profile picture is just a personal Logo of mine. 
 
@@ -11,12 +13,10 @@ My profile picture is just a personal Logo of mine.
 
 ## 🛠 Projects
 
-### Big Ones
+### Released One
 |Repository|Description|Logo|
 |---|---|---|
 |[real-time-manim](https://github.com/BEGINWITHF/real-time-manim.git) |A project trying to let manim users see their ***rendering results earlier*** by popping up a window so the the ***frames are shown and rendered at the same time***. |<img src="logos/real-time-manim.jpg" width="100" height="100" alt="real time manim logo" />|
-|[Animaculum](https://github.com/BEGINWITHF/Animaculum.git)|A project trying to make a bot that can work ***between multi-devices*** also with a always adapting memory system. It will ***not out put in words but in behavior*** codes that control a virtual body. (this can be a lot of work...)|COMING SOON...|
-|[Desktop-Drawer](https://github.com/BEGINWITHF/Desktop-Drawer)|Turn your Windows desktop into a clean, paged workspace.|<img src="logos/Desktop-Drawer.png" width="100" height="100" alt="Desktop Drawer logo" />|
 
 ### Minecraft Mods and Plugins
 > I only public on [Github](https://github.com/BEGINWITHF) and [Modrinth](https://modrinth.com/user/BEGINWITHF)(well... Modrinth review is quiet slow...) also [Curseforge](https://www.curseforge.com/members/beginwithf/projects)
@@ -35,5 +35,6 @@ My profile picture is just a personal Logo of mine.
 |---|---|---|
 |[Lending-Help](https://github.com/BEGINWITHF/Lending-Help.git)|A repository aim to let your ***AI agent operate on another computer*** by linking the two computers with a wire. |COMING SOON...|
 |Manteraction|A GUI for ***editing manim lively***. |<img src="logos/Manteraction.jpg" width="100" height="100" alt="Manteraction logo" />|
-
+|[Animaculum](https://github.com/BEGINWITHF/Animaculum.git)|A project trying to make a bot that can work ***between multi-devices*** also with a always adapting memory system. It will ***not out put in words but in behavior*** codes that control a virtual body. (this can be a lot of work...)|COMING SOON...|
+|[Desktop-Drawer](https://github.com/BEGINWITHF/Desktop-Drawer)|Turn your Windows desktop into a clean, paged workspace.|<img src="logos/Desktop-Drawer.png" width="100" height="100" alt="Desktop Drawer logo" />|
 ---
